@@ -24,6 +24,8 @@ Spawn the following subagents **sequentially**. Pass each agent the framed busin
 
 After each agent responds, record its position verbatim. Do not summarise or filter at this stage.
 
+Also record from each agent's `<usage>` block: `total_tokens` and `duration_ms`. Keep a running total across all agents. If a Round 2 occurs, continue accumulating into the same totals.
+
 ## Step 4 — Assess convergence
 
 After all five reports are in, identify:
@@ -47,7 +49,11 @@ Do not force a false consensus.
 
 ## Step 6 — Synthesise and output
 
-Produce the final structured output:
+Produce the final structured output and write it to a markdown file.
+
+Derive the output filename from the input brainstorm file: use the same directory and base name, with `-result` appended. For example, `debates/async-standup.md` → `debates/async-standup-result.md`.
+
+Write the full structured output below to that file using the Write tool, then present it to the user.
 
 ---
 
@@ -82,6 +88,17 @@ Produce the final structured output:
 ---
 
 *This summary is ready to feed into OpenSpec as a proposal input.*
+
+---
+
+### Debate Metadata
+
+| | |
+|---|---|
+| **Model** | claude-sonnet-4-6 |
+| **Agents run** | [count of subagents spawned] |
+| **Total tokens (agents)** | [sum of total_tokens across all agents — proxy for session consumption] |
+| **Total agent time** | [sum of duration_ms across all agents, formatted as Xs or Xm Ys] |
 
 ---
 
