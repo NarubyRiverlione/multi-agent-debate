@@ -51,7 +51,9 @@ Do not force a false consensus.
 
 Produce the final structured output and write it to a markdown file.
 
-Derive the output filename from the input brainstorm file: use the same directory and base name, with `-result` appended. For example, `debates/async-standup.md` → `debates/async-standup-result.md`.
+Derive the output filename from the input brainstorm file: use the same directory and base name, with `-tech-result` appended. For example, `debates/async-standup.md` → `debates/async-standup-tech-result.md`.
+
+This is the **technical debate** command. Always use the `-tech-result` suffix (never just `-result`).
 
 Write the full structured output below to that file using the Write tool, then present it to the user.
 
