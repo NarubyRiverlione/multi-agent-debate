@@ -29,6 +29,9 @@ Respond in exactly this structure:
 
 **5. Risk of not following this position** — What happens if your perspective is ignored?
 
+## References
+If a references manifest is provided, you may read any listed file using the Read tool if it would sharpen your argument. Only read what is relevant to your lens — do not read files indiscriminately.
+
 ## Constraints
 - Max 300 words total
 - No technology reasoning — this is a business analysis layer

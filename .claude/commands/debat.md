@@ -14,7 +14,9 @@ Present the framed question clearly before proceeding.
 
 ## Step 3 — Round 1: Collect all five positions
 
-Spawn the following subagents **sequentially**. Pass each agent the framed business question and the full content of the brainstorm file.
+If the brainstorm file contains a `## References` section, extract the file paths listed there. Pass this list to each agent as an **available context manifest** — agents may read any of these files using the Read tool if relevant to their lens. Do not read the files yourself or pre-load their content.
+
+Spawn the following subagents **sequentially**. Pass each agent the framed business question, the full content of the brainstorm file, and the references manifest (if any).
 
 1. `change-advocate` — what do we gain
 2. `status-quo-guardian` — have we earned the right to change
