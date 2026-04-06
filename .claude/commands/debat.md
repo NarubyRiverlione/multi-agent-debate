@@ -100,7 +100,7 @@ Write the full structured output below to that file using the Write tool, then p
 | **Model** | claude-sonnet-4-6 |
 | **Agents run** | [count of subagents spawned] |
 | **Total tokens (agents)** | [sum of total_tokens across all agents — proxy for session consumption] |
-| **Total agent time** | [sum of duration_ms across all agents, formatted as Xs or Xm Ys] |
+| **Total agent time** | [sum of duration_ms across all agents, formatted as Xm Ys (e.g. 1m 23s)] |
 
 ---
 
